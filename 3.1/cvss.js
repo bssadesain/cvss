@@ -50,7 +50,7 @@
         ]},
         { key: 'UI', en: 'User Interaction', id: 'Interaksi Pengguna', options: [
             { v: 'N', en: 'None', id: 'Tanpa', ic: 'play', level: 'critical', descEn: 'No other user interaction.', desc: 'Tanpa interaksi pengguna lain.' },
-            { v: 'R', en: 'Required', id: 'Dibutuhkan', ic: 'cursor', level: 'low', descEn: 'Requires interaction from other users (e.g., click)', desc: 'membutuhkan interaksi pengguna lain (mis. click)' }
+            { v: 'R', en: 'Required', id: 'Dibutuhkan', ic: 'cursor', level: 'low', descEn: 'Requires interaction from other users (e.g., click)', desc: 'Membutuhkan interaksi pengguna lain (mis. click)' }
         ]},
         { key: 'S', en: 'Scope', id: 'Cakupan', options: [
             { v: 'C', en: 'Changed', id: 'Berubah', ic: 'expand', level: 'critical', descEn: 'May spread to other components.', desc: 'Bisa menyebar ke komponen lain.' },
