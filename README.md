@@ -1,2 +1,3 @@
 # cvss
-CVSS v3.1 Calculator - static web app (no external dependencies)
+Common Vulnerability Scoring System (CVSS) Score V3.1 Based on FIRST.org Standards.
+
